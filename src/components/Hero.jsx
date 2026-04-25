@@ -125,7 +125,7 @@ const Hero = () => {
         >
           <div className="hero-image-container">
             <img 
-              src="/Premanand-Image.jpg" 
+              src="/Premanand-Updated.png" 
               alt="Premanand K - Software Engineer" 
               className="hero-image"
               onError={(e) => {
